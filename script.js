@@ -46,7 +46,7 @@ function buildCover(product) {
 }
 
 function setTitle(title) {
-  document.title = title ? `${title} | Ebooks` : "Ebooks";
+  document.title = title ? `${title} | Ebooks` : "Liberstack eBooks";
 }
 
 function render(view) {
