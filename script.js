@@ -93,7 +93,7 @@ function ebookView(id) {
       ]),
     el("li", {}, [
       "Leitura",
-      el("span", { text: "Celular, tablet ou e-reader" }),
+      el("span", { text: "PCDesktop, Celular e qualquer dispositivo" }),
     ]),
   ]);
 
