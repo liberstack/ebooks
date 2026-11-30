@@ -1,6 +1,6 @@
 const CONFIG = {
   dataUrl: "ebooks.json",
-  formatLabel: "EPUB",
+  formatLabel: "PDF",
   homeTitle: "EBOOKS",
   homeLead:
     "Material técnico sobre Programação Web, Markdown, Git, VSCode, HTML, CSS, JavaScript e Python.",
@@ -150,7 +150,7 @@ async function init() {
     const response = await fetch(CONFIG.dataUrl);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
-    products = (data.products || []).filter((p) => p.format === "epub");
+    products = (data.products || []).filter((p) => p.format === "pdf");
     window.addEventListener("hashchange", route);
     route();
   } catch (error) {
