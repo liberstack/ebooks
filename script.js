@@ -1,6 +1,6 @@
 const CONFIG = {
   dataUrl: "ebooks.json",
-  formatLabel: "PDF",
+  formatLabel: "ZIP",
   homeTitle: "EBOOKS",
   homeLead:
     "Material técnico sobre Programação Web, Markdown, Git, VSCode, HTML, CSS, JavaScript e Python.",
@@ -93,7 +93,7 @@ function ebookView(id) {
       ]),
     el("li", {}, [
       "Leitura",
-      el("span", { text: "PCDesktop, Celular e qualquer dispositivo" }),
+      el("span", { text: "PCDesktop, Celular ou qualquer dispositivo" }),
     ]),
   ]);
 
@@ -150,7 +150,7 @@ async function init() {
     const response = await fetch(CONFIG.dataUrl);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
-    products = (data.products || []).filter((p) => p.format === "pdf");
+    products = (data.products || []).filter((p) => p.format === "zip");
     window.addEventListener("hashchange", route);
     route();
   } catch (error) {
