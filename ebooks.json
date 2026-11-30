@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": "markdown-pandoc",
+      "title": "Tutorial Markdown e Pandoc",
+      "description": "EPUB Workflow: Aprenda a criar eBooks com Markdown e Pandoc, é um guia prático para aprender a criar, estruturar e exportar livros digitais utilizando Markdown e Pandoc, apresentando um fluxo de trabalho simples e organizado para produção independente de ebooks. O conteúdo começa com uma introdução ao Markdown e seus principais recursos de formatação, avançando para a instalação, configuração e utilização do Pandoc. Você aprenderá a executar comandos pelo terminal e PowerShell, organizar pastas e arquivos do projeto, estruturar capítulos e configurar metadados por meio do arquivo `metadata.yaml`. O material também apresenta o processo completo de conversão e exportação para EPUB, incluindo parâmetros, opções de personalização e boas práticas para gerar arquivos digitais bem estruturados. Ao longo dos capítulos, são apresentados exemplos práticos, comandos e orientações para reproduzir o workflow do início ao fim. O ebook também inclui um checklist de produção para revisar cada etapa do processo, além de um resumo final com os principais conceitos e procedimentos abordados. Ideal para quem deseja produzir seus próprios ebooks utilizando ferramentas gratuitas, formatos abertos e uma abordagem baseada em texto.",
+      "format": "epub",
+      "image": "assets/pandoc.png",
+      "preco": "R$ 80,00"
+    },
+    {
+      "id": "introducao-git-github",
+      "title": "Introdução ao Git e GitHub",
+      "description": "O ebook Introdução ao Git, GitHub e Primeiro Commit apresenta os fundamentos do controle de versão e do gerenciamento de projetos utilizando Git e GitHub, desde os conceitos iniciais até a publicação do primeiro repositório. O conteúdo começa com uma introdução ao controle de versão e à história do Git, explicando sua finalidade e importância no desenvolvimento de software. Em seguida, apresenta a plataforma GitHub, a criação de uma conta e as principais configurações iniciais do ambiente. Você também aprenderá a instalar e utilizar o Git Bash, conhecer os principais comandos Git e compreender operações como inicializar repositórios, adicionar arquivos, registrar alterações e sincronizar projetos. O material avança para a criação do primeiro repositório, realização do primeiro commit e publicação de arquivos no GitHub, incluindo uma introdução ao deploy básico de projetos. Ao longo dos capítulos, são apresentados exemplos práticos, orientações passo a passo e explicações dos principais conceitos. Para finalizar, o ebook reúne um checklist de aprendizado e um resumo geral dos conteúdos, ajudando você a consolidar os conhecimentos e dar os primeiros passos no uso do Git e GitHub.",
+      "format": "epub",
+      "image": "assets/git.png",
+      "preco": "R$ 45,00"
+    },
+    {
+      "id": "html-css-js-landing-pages",
+      "title": "Tutorial JavaScript para Landing Pages, Produtos Digitais e Freelancer",
+      "description": "O Tutorial JavaScript para Landing Pages, Produtos Digitais e Freelancer é um material prático voltado ao desenvolvimento de interfaces web e à criação de projetos digitais utilizando JavaScript, HTML e CSS. O conteúdo apresenta uma introdução à linguagem, sua história e evolução, fundamentos de programação, arquitetura modular, organização semântica de arquivos e estruturação de projetos. Você aprenderá conceitos básicos de HTML e CSS, construção de interfaces, desenvolvimento frontend e integração entre os principais recursos da Web. O tutorial também aborda boas práticas de organização, reutilização de código, templates, boilerplates e estruturas iniciais para acelerar novos projetos. Na parte prática, são explorados exemplos de landing pages, páginas comerciais e interfaces para produtos digitais, com foco em aplicações reais e projetos freelancer. O material inclui orientações básicas de deploy e publicação de projetos na Web, além de exemplos que podem servir como ponto de partida para suas próprias criações.",
+      "format": "epub",
+      "image": "assets/js.png",
+      "preco": "R$ 80,00"
+    },
+    {
+      "id": "introducao-programacao-web",
+      "title": "História da Programação Web",
+      "description": "O ebook HISTÓRIA DA PROGRAMAÇÃO WEB apresenta uma jornada histórica e introdutória pela evolução da internet e das tecnologias que deram origem à Web como conhecemos hoje. O conteúdo começa com uma contextualização sobre o surgimento da internet, os primeiros websites e a evolução da comunicação entre computadores. Ao longo dos capítulos, aborda conceitos fundamentais como HTTP, servidores, navegadores, HTML e o funcionamento básico da arquitetura cliente-servidor. Também apresenta uma introdução à lógica da Web, aos princípios da programação web e à evolução das linguagens e ferramentas utilizadas no desenvolvimento de aplicações. Com uma abordagem histórica e didática, o material percorre diferentes etapas da transformação da Web, desde suas primeiras páginas estáticas até o desenvolvimento de experiências digitais mais interativas e dinâmicas. Uma leitura introdutória para compreender as origens, os fundamentos e a evolução tecnológica da programação web.",
+      "format": "epub",
+      "image": "assets/web.png",
+      "preco": "R$ 45,00"
+    },
+    {
+      "id": "introducao-python",
+      "title": "Introdução ao Python e Projetos Práticos",
+      "description": "O ebook Introdução ao Python: Projetos Práticos, Web Scraping e Data Analysis apresenta os fundamentos da linguagem Python por meio de uma abordagem prática, voltada à automação, manipulação de dados e desenvolvimento de pequenos projetos. O conteúdo começa com uma introdução à linguagem, sua história, características e principais aplicações, avançando para a instalação, configuração do ambiente, boilerplates e templates básicos para organização de código. Os capítulos seguintes exploram fundamentos de programação, modularização, estruturas de arquivos e arquitetura básica de projetos, com exemplos que facilitam a compreensão e a reutilização de código. Na parte prática, o leitor terá contato com projetos introdutórios envolvendo automação de tarefas, criação de web scrapers para coleta de informações na internet, análise e organização de dados (Data Analysis), extração de informações relacionadas a SEO e automação de e-mails (Email Automation). O material também apresenta exemplos de implementação, estruturas reutilizáveis e orientações para desenvolver pequenos scripts e ferramentas independentes. Uma introdução prática ao ecossistema Python, ideal para quem deseja transformar conhecimentos básicos de programação em projetos funcionais e aplicações do mundo real.",
+      "format": "epub",
+      "image": "assets/py.png",
+      "preco": "R$ 80,00"
+    },
+    {
+      "id": "tutorial-vscode",
+      "title": "Tutorial Completo Visual Studio Code",
+      "description": "O Tutorial Completo Visual Studio Code é um ebook desenvolvido para apresentar, ensinar e aprofundar o uso de um dos editores de código mais populares entre desenvolvedores. O conteúdo começa com uma introdução ao VS Code, apresentando sua interface, principais recursos e funcionalidades. Em seguida, aborda a instalação, os primeiros passos e as configurações essenciais para personalizar o ambiente de desenvolvimento. Você também encontrará um capítulo dedicado às extensões, com explicações sobre ferramentas que ampliam a produtividade e facilitam o trabalho com diferentes linguagens de programação. Nas etapas seguintes, o material explora configurações avançadas, personalização do editor, recursos adicionais e ajustes para construir um ambiente de trabalho mais eficiente. Ao final, o ebook apresenta um checklist prático para revisar os principais conceitos e um resumo final com os pontos mais importantes do tutorial. Um material organizado e direto para quem deseja conhecer melhor o VS Code e aproveitar seus recursos no desenvolvimento de projetos.",
+      "format": "epub",
+      "image": "assets/vscode.png",
+      "preco": "R$ 45,00"
+    }
+  ]
+}
