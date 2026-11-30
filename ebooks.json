@@ -9,7 +9,7 @@
       "preco": "R$ 80,00"
     },
     {
-      "id": "introducao-git-github",
+      "id": "git-github",
       "title": "Introdução ao Git e GitHub",
       "description": "O ebook Introdução ao Git, GitHub e Primeiro Commit apresenta os fundamentos do controle de versão e do gerenciamento de projetos utilizando Git e GitHub, desde os conceitos iniciais até a publicação do primeiro repositório. O conteúdo começa com uma introdução ao controle de versão e à história do Git, explicando sua finalidade e importância no desenvolvimento de software. Em seguida, apresenta a plataforma GitHub, a criação de uma conta e as principais configurações iniciais do ambiente. Você também aprenderá a instalar e utilizar o Git Bash, conhecer os principais comandos Git e compreender operações como inicializar repositórios, adicionar arquivos, registrar alterações e sincronizar projetos. O material avança para a criação do primeiro repositório, realização do primeiro commit e publicação de arquivos no GitHub, incluindo uma introdução ao deploy básico de projetos. Ao longo dos capítulos, são apresentados exemplos práticos, orientações passo a passo e explicações dos principais conceitos. Para finalizar, o ebook reúne um checklist de aprendizado e um resumo geral dos conteúdos, ajudando você a consolidar os conhecimentos e dar os primeiros passos no uso do Git e GitHub.",
       "format": "pdf",
@@ -17,27 +17,11 @@
       "preco": "R$ 45,00"
     },
     {
-      "id": "html-css-js-landing-pages",
-      "title": "Tutorial JavaScript para Landing Pages, Produtos Digitais e Freelancer",
-      "description": "O Tutorial JavaScript para Landing Pages, Produtos Digitais e Freelancer é um material prático voltado ao desenvolvimento de interfaces web e à criação de projetos digitais utilizando JavaScript, HTML e CSS. O conteúdo apresenta uma introdução à linguagem, sua história e evolução, fundamentos de programação, arquitetura modular, organização semântica de arquivos e estruturação de projetos. Você aprenderá conceitos básicos de HTML e CSS, construção de interfaces, desenvolvimento frontend e integração entre os principais recursos da Web. O tutorial também aborda boas práticas de organização, reutilização de código, templates, boilerplates e estruturas iniciais para acelerar novos projetos. Na parte prática, são explorados exemplos de landing pages, páginas comerciais e interfaces para produtos digitais, com foco em aplicações reais e projetos freelancer. O material inclui orientações básicas de deploy e publicação de projetos na Web, além de exemplos que podem servir como ponto de partida para suas próprias criações.",
+      "id": "javascript-python",
+      "title": "Códigos, Projetos e Documentação em JavaScript e Python",
+      "description": "Se você está começando do zero e quer aprender a construir para a web de verdade, este kit foi feito para você, porque aqui você começa pela introdução à lógica web e à história da web para entender de onde tudo veio e por que as coisas funcionam do jeito que funcionam, depois você aprende HTML, CSS e JavaScript na prática criando landing pages que vendem e entendendo como funciona uma SPA de verdade, e quando você já estiver confortável no front-end você vai para o Python para criar automações de e-mail, trabalhar com web scraping, organizar dados da web e fazer suas primeiras análises, tudo com código pronto, boilerplates e documentação para você não ficar travado e conseguir montar seu portfólio com projetos reais, e para fechar o ciclo você ainda aprende o deploy básico para tirar seu projeto do seu computador e colocar ele no ar de verdade, com um link para mostrar para recrutador, para cliente ou para quem você quiser, sem medo de configurar servidor e sem enrolação, do jeito que um dev iniciante precisa para começar a ser visto como profissional.",
       "format": "pdf",
-      "image": "assets/js.png",
-      "preco": "R$ 80,00"
-    },
-    {
-      "id": "introducao-programacao-web",
-      "title": "História da Programação Web",
-      "description": "O ebook HISTÓRIA DA PROGRAMAÇÃO WEB apresenta uma jornada histórica e introdutória pela evolução da internet e das tecnologias que deram origem à Web como conhecemos hoje. O conteúdo começa com uma contextualização sobre o surgimento da internet, os primeiros websites e a evolução da comunicação entre computadores. Ao longo dos capítulos, aborda conceitos fundamentais como HTTP, servidores, navegadores, HTML e o funcionamento básico da arquitetura cliente-servidor. Também apresenta uma introdução à lógica da Web, aos princípios da programação web e à evolução das linguagens e ferramentas utilizadas no desenvolvimento de aplicações. Com uma abordagem histórica e didática, o material percorre diferentes etapas da transformação da Web, desde suas primeiras páginas estáticas até o desenvolvimento de experiências digitais mais interativas e dinâmicas. Uma leitura introdutória para compreender as origens, os fundamentos e a evolução tecnológica da programação web.",
-      "format": "pdf",
-      "image": "assets/web.png",
-      "preco": "R$ 45,00"
-    },
-    {
-      "id": "introducao-python",
-      "title": "Introdução ao Python e Projetos Práticos",
-      "description": "O ebook Introdução ao Python: Projetos Práticos, Web Scraping e Data Analysis apresenta os fundamentos da linguagem Python por meio de uma abordagem prática, voltada à automação, manipulação de dados e desenvolvimento de pequenos projetos. O conteúdo começa com uma introdução à linguagem, sua história, características e principais aplicações, avançando para a instalação, configuração do ambiente, boilerplates e templates básicos para organização de código. Os capítulos seguintes exploram fundamentos de programação, modularização, estruturas de arquivos e arquitetura básica de projetos, com exemplos que facilitam a compreensão e a reutilização de código. Na parte prática, o leitor terá contato com projetos introdutórios envolvendo automação de tarefas, criação de web scrapers para coleta de informações na internet, análise e organização de dados (Data Analysis), extração de informações relacionadas a SEO e automação de e-mails (Email Automation). O material também apresenta exemplos de implementação, estruturas reutilizáveis e orientações para desenvolver pequenos scripts e ferramentas independentes. Uma introdução prática ao ecossistema Python, ideal para quem deseja transformar conhecimentos básicos de programação em projetos funcionais e aplicações do mundo real.",
-      "format": "pdf",
-      "image": "assets/py.png",
+      "image": "assets/boilerplates.png",
       "preco": "R$ 80,00"
     },
     {
