@@ -1,6 +1,6 @@
 const CONFIG = {
   dataUrl: "ebooks.json",
-  formatLabel: "ZIP",
+  formatLabel: "ZIP(Arquivos PDF, MD e imagens/ilustrações PNG)",
   homeTitle: "EBOOKS",
   homeLead:
     "Material técnico sobre Programação Web, Markdown, Git, VSCode, HTML, CSS, JavaScript e Python.",
