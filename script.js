@@ -7,35 +7,35 @@
     {
       path: "pandoc",
       title: "Tutorial Markdown e Pandoc",
-      desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
+      desc: "Aprenda a criar eBooks com Markdown e Pandoc.",
       file: "pages/tutorial-pandoc.md",
       cover: "assets/pandoc.png",
     },
     {
       path: "git",
       title: "Tutorial Git/GitHub",
-      desc: "Do primeiro commit ao fluxo de trabalho com repositórios remotos.",
+      desc: "O ebook Introdução ao Git, GitHub e Primeiro Commit.",
       file: "pages/tutorial-git.md",
       cover: "assets/git.png",
     },
     {
       path: "vscode",
       title: "Tutorial VS Code",
-      desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
+      desc: "O Tutorial Completo Visual Studio Code.",
       file: "pages/tutorial-vscode.md",
       cover: "assets/vscode.png",
     },
     {
       path: "boilerplates",
       title: "Projetos e Boilerplates",
-      desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
+      desc: "HTML, CSS e JavaScript na prática criando landing pages.",
       file: "pages/boilerplates.md",
       cover: "assets/boilerplates.png",
     },
     {
       path: "english",
       title: "Inglês Contextual para DEVs",
-      desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
+      desc: "O Inglês Contextual para Programadores e Desenvolvedores.",
       file: "pages/english.md",
       cover: "assets/eng.png",
     },
@@ -76,7 +76,7 @@
     app.innerHTML =
       '<section class="home">' +
       "<h1>Ebooks</h1>" +
-      '<p class="lead">Material técnico sobre Programação Web, JavaScript, HTML, CSS, Markdown, Git, VS Code, Python.</p>' +
+      '<p class="lead">Material técnico sobre Programação Web, Frontend, JavaScript, HTML/CSS, Markdown, Git/VSCode e projetos em Python.</p>' +
       '<ul class="cards">' +
       EBOOKS.map(function (e, i) {
         const num = String(i + 1).padStart(2, "0");
