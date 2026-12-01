@@ -13,7 +13,7 @@ O Inglês Contextual para Programadores e Desenvolvedores é um material introdu
 </div>
 
 
-> R$ 45,00     
+> R$ 80,00     
 <div>
      <a href="https://t.me/liberstack" target="_blank" rel="noopener noreferrer"
         style="display:inline-block; padding:12px 24px; background-color:#16a34a; color:#ffffff; text-decoration:none; font-family:Arial,sans-serif; font-size:16px; font-weight:600; border-radius:6px; text-align:center;">
