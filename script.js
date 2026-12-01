@@ -1,166 +1,206 @@
-const CONFIG = {
-  dataUrl: "ebooks.json",
-  formatLabel: "ZIP(Arquivos PDF, MD e imagens/ilustrações PNG)",
-  homeTitle: "EBOOKS",
-  homeLead:
-    "Material técnico sobre Programação Web, Markdown, Git, VSCode, HTML, CSS, JavaScript e Python.",
-};
+(function () {
+  "use strict";
 
-const app = document.getElementById("app");
-let products = [];
+  // Cada ebook = um arquivo .md dentro de pages/
+  // Para adicionar um novo, basta incluir um objeto aqui.
+  const EBOOKS = [
+    {
+      path: "pandoc",
+      title: "Tutorial Markdown e Pandoc",
+      desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
+      file: "pages/tutorial-pandoc.md",
+      cover: "assets/pandoc.png",
+    },
+    {
+      path: "git",
+      title: "Tutorial Git/GitHub",
+      desc: "Do primeiro commit ao fluxo de trabalho com repositórios remotos.",
+      file: "pages/tutorial-git.md",
+      cover: "assets/git.png",
+    },
+    {
+      path: "vscode",
+      title: "Tutorial VS Code",
+      desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
+      file: "pages/tutorial-vscode.md",
+      cover: "assets/vscode.png",
+    },
+    {
+      path: "boilerplates",
+      title: "Projetos e Boilerplates",
+      desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
+      file: "pages/boilerplates.md",
+      cover: "assets/boilerplates.png",
+    },
+    {
+      path: "english",
+      title: "Inglês Contextual para DEVs",
+      desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
+      file: "pages/english.md",
+      cover: "assets/eng.png",
+    },
+  ];
 
-/* Utilitários */
+  const app = document.getElementById("app");
+  const nav = document.getElementById("nav");
+  const cache = {};
 
-function el(tag, props = {}, children = []) {
-  const node = document.createElement(tag);
-  for (const [key, value] of Object.entries(props)) {
-    if (key === "text") node.textContent = value;
-    else if (key === "class") node.className = value;
-    else node.setAttribute(key, value);
-  }
-  for (const child of [].concat(children)) {
-    if (child) node.append(child);
-  }
-  return node;
-}
-
-function buildCover(product) {
-  const wrap = el("div", { class: "cover" });
-  const img = el("img", {
-    src: product.image,
-    alt: `Capa do ebook ${product.title}`,
-    loading: "lazy",
-  });
-  img.addEventListener("error", () => {
-    wrap.replaceChildren(
-      el("div", {
-        class: "cover-fallback",
-        role: "img",
-        "aria-label": `Capa do ebook ${product.title}`,
-        text: product.title,
-      }),
-    );
-  });
-  wrap.append(img);
-  return wrap;
-}
-
-function setTitle(title) {
-  document.title = title ? `${title} | Ebooks` : "Liberstack eBooks";
-}
-
-function render(view) {
-  app.replaceChildren(view);
-  window.scrollTo(0, 0);
-  app.focus({ preventScroll: true });
-}
-
-/* Páginas */
-
-function homeView() {
-  setTitle("");
-
-  const hero = el("section", { class: "hero" }, [
-    el("h1", { text: CONFIG.homeTitle }),
-    el("p", { text: CONFIG.homeLead }),
-  ]);
-
-  const list = el("ul", { class: "grid" });
-  for (const product of products) {
-    const card = el("a", { class: "card", href: `#/ebook/${product.id}` }, [
-      buildCover(product),
-      el("h2", { text: product.title }),
-      product.preco && el("p", { class: "price", text: product.preco }),
-    ]);
-    list.append(el("li", {}, card));
+  function escapeHTML(str) {
+    return str.replace(/[&<>"']/g, function (c) {
+      return {
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;",
+      }[c];
+    });
   }
 
-  return el("div", {}, [hero, list]);
-}
-
-function ebookView(id) {
-  const product = products.find((p) => p.id === id);
-  if (!product) return notFoundView();
-
-  setTitle(product.title);
-
-  const facts = el("ul", { class: "facts" }, [
-    el("li", {}, ["Formato", el("span", { text: CONFIG.formatLabel })]),
-    product.preco &&
-      el("li", { class: "facts-price" }, [
-        "Preço",
-        el("span", { text: product.preco }),
-      ]),
-    el("li", {}, [
-      "Leitura",
-      el("span", { text: "PCDesktop, Celular ou qualquer dispositivo" }),
-    ]),
-  ]);
-
-  const contact = el("a", {
-    class: "btn",
-    href: "https://t.me/liberstack",
-    target: "_blank",
-    rel: "noopener noreferrer",
-    text: "💬 Comprar",
-  });
-
-  return el("div", {}, [
-    el("a", { class: "back", href: "#/", text: "Voltar ao catálogo" }),
-    el("article", { class: "detail" }, [
-      buildCover(product),
-      el("div", {}, [
-        el("h1", { text: product.title }),
-        el("p", { text: product.description }),
-        facts,
-        contact,
-      ]),
-    ]),
-  ]);
-}
-
-function notFoundView() {
-  setTitle("Ebook não encontrado");
-  return el("section", { class: "state" }, [
-    el("h1", { text: "Ebook não encontrado" }),
-    el("p", { text: "O endereço não corresponde a nenhum ebook do catálogo." }),
-    el("a", { class: "btn", href: "#/", text: "Ver catálogo" }),
-  ]);
-}
-
-function errorView() {
-  setTitle("Erro ao carregar");
-  return el("section", { class: "state" }, [
-    el("h1", { text: "Não foi possível carregar o catálogo" }),
-    el("p", { text: "Verifique sua conexão e recarregue a página." }),
-    el("button", { class: "btn", type: "button", text: "Recarregar" }),
-  ]);
-}
-
-/* Router */
-
-function route() {
-  const [, section, id] = location.hash.split("/");
-  if (section === "ebook" && id) render(ebookView(decodeURIComponent(id)));
-  else render(homeView());
-}
-
-async function init() {
-  try {
-    const response = await fetch(CONFIG.dataUrl);
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
-    products = (data.products || []).filter((p) => p.format === "zip");
-    window.addEventListener("hashchange", route);
-    route();
-  } catch (error) {
-    console.error(error);
-    const view = errorView();
-    view
-      .querySelector("button")
-      .addEventListener("click", () => location.reload());
-    render(view);
+  function currentPath() {
+    // aceita "#/git", "#git" ou vazio
+    return location.hash.replace(/^#\/?/, "").replace(/\/$/, "");
   }
-}
 
-init();
+  function renderNav(active) {
+    nav.innerHTML = EBOOKS.map(function (e) {
+      const cls = e.path === active ? ' class="active"' : "";
+      return (
+        '<a href="#/' + e.path + '"' + cls + ">" + escapeHTML(e.title) + "</a>"
+      );
+    }).join("");
+  }
+
+  function renderHome() {
+    document.title = "Ebooks";
+    app.innerHTML =
+      '<section class="home">' +
+      "<h1>Ebooks</h1>" +
+      '<p class="lead">Escolha um ebook para ver a demonstração.</p>' +
+      '<ul class="cards">' +
+      EBOOKS.map(function (e, i) {
+        const num = String(i + 1).padStart(2, "0");
+        // capa em miniatura; sem imagem, usa o bloco numerado
+        const thumb = e.cover
+          ? '<img class="cover-img" src="' +
+            e.cover +
+            '" alt="" loading="lazy">'
+          : '<span class="cover" aria-hidden="true">' + num + "</span>";
+        return (
+          '<li><a class="card" href="#/' +
+          e.path +
+          '">' +
+          thumb +
+          '<span class="card-body">' +
+          "<h2>" +
+          escapeHTML(e.title) +
+          "</h2>" +
+          "<p>" +
+          escapeHTML(e.desc) +
+          "</p>" +
+          '<span class="more">Ler demonstração &rarr;</span>' +
+          "</span>" +
+          "</a></li>"
+        );
+      }).join("") +
+      "</ul>" +
+      "</section>";
+  }
+
+  function renderNotFound() {
+    document.title = "Página não encontrada";
+    app.innerHTML =
+      '<section class="home"><h1>Página não encontrada</h1>' +
+      '<p><a href="#/">Voltar ao início</a></p></section>';
+  }
+
+  function renderError(msg) {
+    app.innerHTML =
+      '<section class="home"><h1>Erro</h1><p>' +
+      escapeHTML(msg) +
+      "</p>" +
+      '<p><a href="#/">Voltar ao início</a></p></section>';
+  }
+
+  function pager(index) {
+    const prev = EBOOKS[index - 1];
+    const next = EBOOKS[index + 1];
+    let html = '<div class="pager">';
+    html += prev
+      ? '<a href="#/' +
+        prev.path +
+        '">&larr; ' +
+        escapeHTML(prev.title) +
+        "</a>"
+      : "<span></span>";
+    html += next
+      ? '<a href="#/' +
+        next.path +
+        '">' +
+        escapeHTML(next.title) +
+        " &rarr;</a>"
+      : "<span></span>";
+    return html + "</div>";
+  }
+
+  async function loadMarkdown(file) {
+    if (cache[file] !== undefined) return cache[file];
+    const res = await fetch(file);
+    if (!res.ok)
+      throw new Error(
+        "Não foi possível carregar " + file + " (" + res.status + ").",
+      );
+    cache[file] = await res.text();
+    return cache[file];
+  }
+
+  async function renderEbook(index) {
+    const ebook = EBOOKS[index];
+    document.title = ebook.title;
+    app.innerHTML = '<p class="loading">Carregando...</p>';
+
+    try {
+      const md = await loadMarkdown(ebook.file);
+      // evita race condition se o usuário trocou de rota durante o fetch
+      if (currentPath() !== ebook.path) return;
+
+      if (!md.trim()) {
+        app.innerHTML =
+          '<article class="ebook"><p>Este ebook ainda está vazio.</p></article>' +
+          pager(index);
+        return;
+      }
+      app.innerHTML =
+        '<article class="ebook">' +
+        marked.parse(md) +
+        "</article>" +
+        pager(index);
+    } catch (err) {
+      renderError(
+        err.message +
+          " Se abriu o arquivo direto (file://), use um servidor local.",
+      );
+    }
+  }
+
+  function router() {
+    const path = currentPath();
+    renderNav(path);
+
+    if (path === "") {
+      renderHome();
+    } else {
+      const index = EBOOKS.findIndex(function (e) {
+        return e.path === path;
+      });
+      if (index === -1) renderNotFound();
+      else renderEbook(index);
+    }
+
+    window.scrollTo(0, 0);
+    app.focus({ preventScroll: true });
+  }
+
+  window.addEventListener("hashchange", router);
+  window.addEventListener("DOMContentLoaded", router);
+})();

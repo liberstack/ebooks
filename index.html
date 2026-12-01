@@ -4,29 +4,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Liberstack</title>
+  <title>Ebooks</title>
   <link rel="icon" type="image/png" href="anchor.png">
-  <meta name="description" content="Ebooks em PDF sobre programação web, Git, Markdown e trabalho freelancer.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <a class="skip" href="#app">Ir para o conteúdo</a>
-
-  <header class="site-header">
-    <a class="brand" href="#/">Liberstack</a>
-    <nav aria-label="Principal">
-      <a href="#/">Catálogo</a>
-    </nav>
+  <header class="topbar">
+    <a class="brand" href="#/">Ebooks</a>
+    <nav id="nav"></nav>
   </header>
 
   <main id="app" tabindex="-1"></main>
 
-  <footer class="site-footer">
-    <p>Meu nome é <strong>Guilherme Ribeiro</strong>, programador Web com foco em JavaScript e Python.
+  <footer class="footer">
+    <p style="text-align: left;">Meu nome é <strong>Guilherme Ribeiro</strong>, programador Web com foco em JavaScript e
+      Python.
       Publicações e materiais digitais de produção independente, com venda direta e atendimento personalizado.
       O pagamento é realizado via PIX ou transferência bancária. Após a confirmação, o arquivo digital compactado (ZIP)
       é enviado
@@ -43,6 +36,7 @@
     </p>
   </footer>
 
+  <script src="marked.min.js"></script>
   <script src="script.js"></script>
 </body>
 
