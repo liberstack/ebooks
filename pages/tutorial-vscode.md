@@ -9,7 +9,7 @@ O Tutorial Completo Visual Studio Code é um ebook desenvolvido para apresentar,
 
 
 <div>
-  <img style="margin-left: 0; width: 42%; height: 42%;" src="assets/vscode.png" alt="Descrição da imagem">
+  <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/vscode.png" alt="Descrição da imagem">
 </div>
 
 > R$ 45,00     

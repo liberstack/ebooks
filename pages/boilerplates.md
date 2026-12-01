@@ -10,7 +10,7 @@ Se você está começando do zero e quer aprender a construir para a web de verd
 
 
 <div>
-  <img style="margin-left: 0; width: 42%; height: 42%;" src="assets/boilerplates.png" alt="Descrição da imagem">
+  <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/boilerplates.png" alt="Descrição da imagem">
 </div>
 
 > R$ 45,00     

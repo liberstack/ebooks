@@ -8,7 +8,7 @@ O ebook Introdução ao Git, GitHub e Primeiro Commit apresenta os fundamentos d
 
 
 <div>
-  <img style="margin-left: 0; width: 42%; height: 42%;" src="assets/git.png" alt="Descrição da imagem">
+  <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/git.png" alt="Descrição da imagem">
 </div>
 
 
