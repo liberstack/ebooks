@@ -4,8 +4,11 @@
 
 
 
-EPUB Workflow: Aprenda a criar eBooks com Markdown e Pandoc, é um guia prático para aprender a criar, estruturar e exportar livros digitais utilizando Markdown e Pandoc, apresentando um fluxo de trabalho simples e organizado para produção independente de ebooks. O conteúdo começa com uma introdução ao Markdown e seus principais recursos de formatação, avançando para a instalação, configuração e utilização do Pandoc. Você aprenderá a executar comandos pelo terminal e PowerShell, organizar pastas e arquivos do projeto, estruturar capítulos e configurar metadados por meio do arquivo `metadata.yaml`. O material também apresenta o processo completo de conversão e exportação para EPUB, incluindo parâmetros, opções de personalização e boas práticas para gerar arquivos digitais bem estruturados. Ao longo dos capítulos, são apresentados exemplos práticos, comandos e orientações para reproduzir o workflow do início ao fim. O ebook também inclui um checklist de produção para revisar cada etapa do processo, além de um resumo final com os principais conceitos e procedimentos abordados. Ideal para quem deseja produzir seus próprios ebooks utilizando ferramentas gratuitas, formatos abertos e uma abordagem baseada em texto.
+O **Aprenda a Criar eBooks com Markdown e Pandoc** é um guia prático para quem deseja produzir seus próprios livros digitais utilizando ferramentas gratuitas e formatos abertos. O material apresenta um fluxo de trabalho organizado, desde a escrita e estruturação do conteúdo até a geração do arquivo pdf/docx/html/gfm/epub/pptx/latex, entre vários formatos possíveis.
 
+Você aprenderá os fundamentos do Markdown, a instalação e configuração do Pandoc, a utilização de comandos no terminal e PowerShell e a organização dos arquivos do projeto. O ebook também aborda a estruturação de capítulos, configuração de metadados com `metadata.yaml` e conversão para EPUB, incluindo parâmetros de exportação e opções de personalização.
+
+Com exemplos práticos, comandos comentados e orientações passo a passo, o material apresenta um workflow reproduzível do início ao fim. Inclui ainda um checklist de produção e um resumo dos principais procedimentos, permitindo que você desenvolva e publique seus próprios ebooks com autonomia e organização.
 
 
 

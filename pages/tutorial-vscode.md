@@ -2,8 +2,11 @@
 
 
 
-O Tutorial Completo Visual Studio Code é um ebook desenvolvido para apresentar, ensinar e aprofundar o uso de um dos editores de código mais populares entre desenvolvedores. O conteúdo começa com uma introdução ao VS Code, apresentando sua interface, principais recursos e funcionalidades. Em seguida, aborda a instalação, os primeiros passos e as configurações essenciais para personalizar o ambiente de desenvolvimento. Você também encontrará um capítulo dedicado às extensões, com explicações sobre ferramentas que ampliam a produtividade e facilitam o trabalho com diferentes linguagens de programação. Nas etapas seguintes, o material explora configurações avançadas, personalização do editor, recursos adicionais e ajustes para construir um ambiente de trabalho mais eficiente. Ao final, o ebook apresenta um checklist prático para revisar os principais conceitos e um resumo final com os pontos mais importantes do tutorial. Um material organizado e direto para quem deseja conhecer melhor o VS Code e aproveitar seus recursos no desenvolvimento de projetos.
+O **Tutorial Completo Visual Studio Code** é um ebook dedicado a apresentar os principais recursos e funcionalidades de um dos editores de código mais utilizados no desenvolvimento de software. O material começa pela interface do VS Code, instalação, primeiros passos e configurações essenciais para personalizar seu ambiente de trabalho.
 
+Ao longo dos capítulos, você aprenderá a utilizar extensões, explorar recursos de produtividade, ajustar configurações avançadas e personalizar o editor para diferentes linguagens e necessidades de desenvolvimento. O conteúdo combina explicações práticas e orientações para construir um ambiente de programação mais organizado e eficiente.
+
+Com uma abordagem direta e progressiva, o ebook reúne os principais recursos do VS Code, exemplos de configuração e um checklist para revisar o aprendizado. Um guia para quem deseja conhecer melhor o editor e aproveitar suas ferramentas no desenvolvimento de projetos.
 
 
 

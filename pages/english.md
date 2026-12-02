@@ -4,8 +4,11 @@
 
 
 
-O Inglês Contextual para Programadores e Desenvolvedores é um material introdutório desenvolvido para quem deseja começar a compreender e utilizar o inglês no contexto da tecnologia e da programação. O ebook apresenta conceitos básicos do idioma, vocabulário essencial e expressões frequentemente encontradas na documentação técnica, ferramentas e ambientes de desenvolvimento. Por meio de pequenas histórias (Short Stories), análise de frases e exercícios de interpretação, você aprenderá novas palavras dentro de situações contextualizadas, facilitando a compreensão e a memorização. O conteúdo também aborda estruturas gramaticais fundamentais, formação de frases, pronomes, verbos e tempos verbais, sempre com foco na aplicação prática. A proposta é utilizar um método de aprendizagem contextual, relacionando vocabulário, leitura e interpretação em vez de trabalhar apenas com listas isoladas de palavras. Inclui contos curtos, exemplos comentados e vocabulários organizados para ampliar gradualmente sua familiaridade com o idioma. Um ponto de partida para desenvolvedores que desejam ler documentação, compreender termos técnicos e desenvolver sua autonomia na leitura em inglês.
+O **Inglês Contextual para Programadores e Desenvolvedores** é um ebook introdutório para quem deseja aprender os fundamentos do inglês aplicados ao universo da tecnologia. O material apresenta vocabulário essencial, expressões comuns na programação e termos frequentemente encontrados em documentações técnicas, ferramentas e ambientes de desenvolvimento.
 
+Por meio de pequenas histórias (*Short Stories*), análise de frases, exemplos comentados e exercícios de interpretação, você aprende novas palavras dentro de contextos reais de uso. O conteúdo também aborda gramática básica, formação de frases, pronomes, verbos e tempos verbais, sempre relacionando teoria e aplicação prática.
+
+A proposta é aprender inglês por meio da leitura e da contextualização, facilitando a compreensão e a memorização do vocabulário. Um ponto de partida para desenvolvedores que desejam compreender melhor a documentação técnica, interpretar conteúdos em inglês e conquistar mais autonomia nos estudos e na programação.
 
 
 <div>

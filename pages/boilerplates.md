@@ -3,10 +3,11 @@
 
 
 
+Se você está começando do zero e quer aprender a construir para a web de verdade, este kit foi desenvolvido para orientar seus primeiros passos como desenvolvedor. Comece entendendo a lógica de programação, a história da Web e os fundamentos que explicam como a internet e as aplicações funcionam.
 
+Avance para o desenvolvimento front-end com HTML, CSS e JavaScript, criando landing pages e aplicações SPA. Depois, explore Python para desenvolver automações de e-mail, trabalhar com web scraping, coletar e organizar dados. Tudo acompanhado de códigos prontos, boilerplates, exemplos e documentação para facilitar seus estudos e experimentos.
 
-Se você está começando do zero e quer aprender a construir para a web de verdade, este kit foi feito para você, porque aqui você começa pela introdução à lógica web e à história da web para entender de onde tudo veio e por que as coisas funcionam do jeito que funcionam, depois você aprende HTML, CSS e JavaScript na prática criando landing pages que vendem e entendendo como funciona uma SPA de verdade, e quando você já estiver confortável no front-end você vai para o Python para criar automações de e-mail, trabalhar com web scraping, organizar dados da web e fazer suas primeiras análises, tudo com código pronto, boilerplates e documentação para você não ficar travado e conseguir montar seu portfólio com projetos reais, e para fechar o ciclo você ainda aprende o deploy básico para tirar seu projeto do seu computador e colocar ele no ar de verdade, com um link para mostrar para recrutador, para cliente ou para quem você quiser, sem medo de configurar servidor e sem enrolação, do jeito que um dev iniciante precisa para começar a ser visto como profissional.
-
+Para completar sua jornada, aprenda os fundamentos de deploy e publicação de projetos na internet. A proposta é transformar conhecimento em prática: construir projetos reais, montar seu portfólio e ter trabalhos publicados para apresentar a recrutadores, clientes ou à comunidade de desenvolvedores.
 
 
 <div>

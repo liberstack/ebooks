@@ -2,8 +2,11 @@
 
 
 
-O ebook Introdução ao Git, GitHub e Primeiro Commit apresenta os fundamentos do controle de versão e do gerenciamento de projetos utilizando Git e GitHub, desde os conceitos iniciais até a publicação do primeiro repositório. O conteúdo começa com uma introdução ao controle de versão e à história do Git, explicando sua finalidade e importância no desenvolvimento de software. Em seguida, apresenta a plataforma GitHub, a criação de uma conta e as principais configurações iniciais do ambiente. Você também aprenderá a instalar e utilizar o Git Bash, conhecer os principais comandos Git e compreender operações como inicializar repositórios, adicionar arquivos, registrar alterações e sincronizar projetos. O material avança para a criação do primeiro repositório, realização do primeiro commit e publicação de arquivos no GitHub, incluindo uma introdução ao deploy básico de projetos. Ao longo dos capítulos, são apresentados exemplos práticos, orientações passo a passo e explicações dos principais conceitos. Para finalizar, o ebook reúne um checklist de aprendizado e um resumo geral dos conteúdos, ajudando você a consolidar os conhecimentos e dar os primeiros passos no uso do Git e GitHub.
+O ebook **Introdução ao Git, GitHub e Primeiro Commit** apresenta os fundamentos do controle de versão e do gerenciamento de projetos com Git e GitHub. Você começa entendendo a importância do versionamento no desenvolvimento de software, conhece a história do Git e aprende a configurar sua conta e seu ambiente de trabalho no GitHub.
 
+Na prática, o material aborda a instalação e utilização do Git Bash, os principais comandos e operações do Git, a inicialização de repositórios, o registro de alterações e a sincronização de arquivos. Você também aprende a criar seu primeiro repositório, realizar um commit e publicar seus projetos no GitHub, com uma introdução ao deploy básico.
+
+Com explicações passo a passo, exemplos práticos e um checklist de aprendizado, o ebook oferece uma introdução organizada ao fluxo básico de versionamento. Um ponto de partida para quem deseja começar a organizar seus projetos, acompanhar alterações no código e utilizar Git e GitHub no desenvolvimento.
 
 
 
