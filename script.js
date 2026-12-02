@@ -98,7 +98,7 @@
           "<p>" +
           escapeHTML(e.desc) +
           "</p>" +
-          '<span class="more">Ler demonstração &rarr;</span>' +
+          '<span class="more">Explorar &rarr;</span>' +
           "</span>" +
           "</a></li>"
         );
