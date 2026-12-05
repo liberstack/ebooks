@@ -14,7 +14,9 @@ Para completar sua jornada, aprenda os fundamentos de deploy e publicação de p
   <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/boilerplates.png" alt="Descrição da imagem">
 </div>
 
-> R$ 80,00     
+> R$ 80,00   
+> Arquivo ZIP com PDF, documentação Markdown e imagens/ilustrações 
+   
 
 
 <div>

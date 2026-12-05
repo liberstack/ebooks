@@ -15,7 +15,10 @@ Com uma abordagem direta e progressiva, o ebook reúne os principais recursos do
   <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/vscode.png" alt="Descrição da imagem">
 </div>
 
-> R$ 45,00     
+> R$ 45,00    
+> Arquivo ZIP com PDF, documentação Markdown e imagens/ilustrações 
+
+
 <div>
      <a href="https://t.me/liberstack" target="_blank" rel="noopener noreferrer"
         style="display:inline-block; padding:12px 24px; background-color:#16a34a; color:#ffffff; text-decoration:none; font-family:Arial,sans-serif; font-size:16px; font-weight:600; border-radius:6px; text-align:center;">
