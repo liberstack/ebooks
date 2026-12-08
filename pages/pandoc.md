@@ -14,7 +14,7 @@
 
 
 <div>
-  <img style="margin-left: 0; width: 42%; height: 42%;" src="assets/pandoc.png" alt="Descrição da imagem">
+  <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/pandoc.png" alt="Descrição da imagem">
 </div>
 
 
