@@ -1,5 +1,5 @@
-
 User-agent: *
 Allow: /
 
+# Troque pelo endereço real do site
 Sitemap: https://liberstack.pages.dev/sitemap.xml
