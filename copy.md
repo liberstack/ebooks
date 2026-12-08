@@ -8,7 +8,7 @@ O Liberstack Dev Pack reúne uma coleção de publicações técnicas independen
 
 
 
-**Pacote digital com 5 publicações técnicas e materiais complementares.**
+**📦 Pacote digital com publicações técnicas e materiais complementares.**
 
 ```text
 LIBERSTACK-DEV-PACK/
