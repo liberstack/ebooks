@@ -4,21 +4,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ebooks</title>
+  <title>Liberstack Dev Pack</title>
   <link rel="icon" type="image/png" href="anchor.png">
+  <meta name="description" content="Pacote digital com 5 publicações técnicas e materiais complementares.">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <header class="topbar">
-    <a class="brand" href="#/">Ebooks</a>
-    <nav id="nav"></nav>
+
+  <header class="navbar">
+    <a href="#top" class="logo">Liberstack</a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#footer">Contato</a>
+    </nav>
   </header>
 
-  <main id="app" tabindex="-1"></main>
+  <main id="top">
+    <div id="root" class="content">
+      <p class="loading">Carregando...</p>
+    </div>
+  </main>
 
-  <footer class="footer">
-    <p style="text-align: left;">Meu nome é <strong>Guilherme Ribeiro</strong>, programador Web com foco em JavaScript e
+  <footer id="footer" class="footer">
+    <p style="text-align: left;">Meu nome é <strong>Guilherme Ribeiro</strong>, programador Web com foco
+      em JavaScript e
       Python.
       Publicações e materiais digitais de produção independente, com venda direta e atendimento personalizado.
       O pagamento é realizado via PIX ou transferência bancária. Após a confirmação, o arquivo digital compactado (ZIP)
@@ -29,11 +39,12 @@
 
 
       <br><strong>▼ Contato</strong>
-      <br><a href="https://t.me/liberstack">Telegram ↗</a>
-      <br><a href="https://github.com/liberstack">GitHub ↗</a>
-      <br><a href="mailto:topverbs@gmail.com">topverbs@gmail.com</a>
-      <br>&copy; 2026 Liberstack
+      <br><a style="color: orange;" href="https://t.me/liberstack">Telegram ↗</a>
+      <br><a style="color: orange;" href="https://github.com/liberstack">GitHub ↗</a>
+      <br><a style="color: orange;" href="https://linkedin.com/in/gribeirodev">LinkedIn ↗</a>
+      <br><a style="color: orange;" href="mailto:topverbs@gmail.com">topverbs@gmail.com</a>
     </p>
+    <p>© <span id="year"></span> Liberstack</p>
   </footer>
 
   <script src="marked.min.js"></script>
