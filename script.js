@@ -12,7 +12,7 @@
       cover: "assets/pandoc.png",
     },
     {
-      path: "git",
+      path: "roadmap",
       title: "Roadmap DEVPACK",
       desc: "Do primeiro commit ao fluxo de trabalho com repositórios remotos.",
       file: "pages/roadmap.md",
