@@ -2,7 +2,7 @@
 
 
 
-O Liberstack Dev Pack reúne uma coleção de publicações técnicas independentes sobre programação, ferramentas de desenvolvimento, documentação e produtividade. O pacote inclui materiais sobre **Markdown e Pandoc, Git e GitHub, Visual Studio Code, projetos e boilerplates em JavaScript e Python, além de inglês contextual para desenvolvedores**. São tutoriais, conteúdos didáticos, códigos, exemplos, gráficos, tabelas e recursos complementares organizados para consulta e aplicação prática. Uma coleção digital para quem estuda programação, desenvolve projetos e busca ampliar seus conhecimentos técnicos, sem depender de cursos extensos ou conteúdos dispersos. Produção independente, pagamento direto via PIX ou transferência bancária e entrega do pacote digital compactado por e-mail ou link de transferência.
+O Liberstack Dev Pack reúne uma coleção de publicações técnicas independentes sobre programação, ferramentas de desenvolvimento, documentação e produtividade. O pacote inclui materiais sobre **Markdown e Pandoc, Git e GitHub, Visual Studio Code, projetos e boilerplates em JavaScript e Python, além de inglês contextual para desenvolvedores**. São tutoriais, conteúdos didáticos, códigos, exemplos, gráficos, tabelas e recursos complementares organizados para consulta e aplicação prática. Uma coleção digital para quem estuda programação, desenvolve projetos, produtos e busca ampliar seus conhecimentos técnicos. Produção independente, pagamento direto via PIX ou transferência bancária e entrega do pacote digital compactado por e-mail ou link de transferência.
 
 
 
