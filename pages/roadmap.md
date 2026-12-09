@@ -11,10 +11,20 @@
 
 **E o melhor: você termina sabendo para onde ir.** O pacote apresenta o próximo nível, com back-end, APIs, bancos de dados, estruturas de dados e DevOps, além de referências oficiais e acadêmicas para continuar estudando. Chega de pular de tutorial em tutorial. Baixe o **Roadmap Web Dev Pack**, siga o mapa e faça o seu primeiro commit hoje.
 
-
 <div>
   <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/roadmap.png" alt="Descrição da imagem">
 </div>
+
+- **Formato:** EPUB 
+- **Extensão:** Aproximadamente 100 páginas
+- **Linguagens:** JavaScript e Python
+- **Fundamentos:** HTML, CSS, Git e GitHub
+- **Projetos:** SPA, automação, web scraping e análise de dados
+- **Tópicos:** APIs, back-end, bancos de dados e DevOps
+- **Extras:** Roadmaps e referências técnicas
+
+
+
 
 **PREÇO R$ 85,00**    
 

@@ -11,11 +11,22 @@
 **Crie uma vez o seu fluxo e use em todos os próximos livros.** Seja para publicar um guia, uma apostila, um manual técnico ou o seu primeiro ebook, você trabalha com arquivos simples, que são seus e podem ser versionados com Git. Pare de brigar com a formatação e volte a fazer o que importa: escrever. Baixe o **EPUB Workflow** e transforme suas ideias em ebook.
 
 
-
-
 <div>
   <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/pandoc.png" alt="Descrição da imagem">
 </div>
+
+
+
+- **Formato:** EPUB
+- **Tema:** Markdown e Pandoc
+- **Conteúdo:** Guia prático passo a passo
+- **Ferramentas:** Markdown, Pandoc, terminal e PowerShell
+- **Recursos:** Metadados YAML, capas, CSS e sumário automático
+- **Extensão:** Aproximadamente 50 páginas
+
+
+
+
 
 
 **PREÇO R$ 54,00**    

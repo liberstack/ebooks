@@ -10,10 +10,20 @@
 
 **É o seu ponto de partida para ler com mais autonomia.** Com vocabulários organizados e contos curtos, você amplia aos poucos a familiaridade com o idioma e ganha base para ler documentação e entender termos técnicos. Comece pelo **Inglês Contextual para Programadores e Desenvolvedores** e dê o primeiro passo para que o inglês deixe de ser uma barreira no seu código.
 
-
 <div>
   <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/english.png" alt="Descrição da imagem">
 </div>
+
+
+- **Formato:** EPUB
+- **Extensão:** Aproximadamente 50 páginas
+- **Nível:** Introdutório
+- **Vocabulário:** Inglês técnico para desenvolvedores
+- **Conteúdo:** Short stories, gramática, frases e exercícios
+- **Foco:** Leitura e interpretação de documentação técnica
+
+
+
 
 
 **PREÇO R$ 54,00**    
