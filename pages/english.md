@@ -16,7 +16,7 @@
 </div>
 
 
-**PREÇO R$ 45,00**    
+**PREÇO R$ 54,00**    
 
 <div>
      <a href="https://t.me/liberstack" target="_blank" rel="noopener noreferrer"
