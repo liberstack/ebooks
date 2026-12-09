@@ -13,7 +13,7 @@
     },
     {
       path: "roadmap",
-      title: "Roadmap DEVPACK",
+      title: "Roadmap WEB DEV",
       desc: "Do primeiro commit ao fluxo de trabalho com repositórios remotos.",
       file: "pages/roadmap.md",
       cover: "assets/roadmap.png",
