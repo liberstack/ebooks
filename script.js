@@ -62,7 +62,7 @@
     app.innerHTML =
       '<section class="home">' +
       "<h1>Ebooks</h1>" +
-      '<p class="lead">Livros técnicos sobre programação com foco em JavaScript e Python.</p>' +
+      '<p class="lead">Livros técnicos sobre Programação Web, projetos JavaScript, Python, Markdown, Workflow e ferramentas digitais.</p>' +
       '<ul class="cards">' +
       EBOOKS.map(function (e, i) {
         const num = String(i + 1).padStart(2, "0");
