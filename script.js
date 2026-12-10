@@ -13,7 +13,7 @@
     },
     {
       path: "roadmap",
-      title: "Roadmap WEB DEV",
+      title: "Roadmap JS / PY",
       desc: "Do primeiro commit ao fluxo de trabalho com repositórios remotos.",
       file: "pages/roadmap.md",
       cover: "assets/roadmap.png",
