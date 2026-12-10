@@ -15,8 +15,8 @@
   <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/roadmap.png" alt="Descrição da imagem">
 </div>
 
-- **Formato:** EPUB 
-- **Extensão:** Aproximadamente 100 páginas
+- **Formato:** ZIP (Arquivos/Documentação Markdown) 
+- **Extensão:** Aproximadamente 20 arquivos
 - **Linguagens:** JavaScript e Python
 - **Fundamentos:** HTML, CSS, Git e GitHub
 - **Projetos:** SPA, automação, web scraping e análise de dados
