@@ -5,11 +5,11 @@
   // Para adicionar um novo, basta incluir um objeto aqui.
   const EBOOKS = [
     {
-      path: "pandoc",
-      title: "Tutorial EPUB Workflow",
+      path: "english",
+      title: "Inglês para DEVs",
       desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
-      file: "pages/pandoc.md",
-      cover: "assets/pandoc.png",
+      file: "pages/english.md",
+      cover: "assets/english.png",
     },
     {
       path: "roadmap",
@@ -19,11 +19,11 @@
       cover: "assets/roadmap.png",
     },
     {
-      path: "english",
-      title: "Inglês para DEVs",
+      path: "pandoc",
+      title: "Tutorial EPUB Workflow",
       desc: "Configuração, atalhos e extensões para trabalhar com mais produtividade.",
-      file: "pages/english.md",
-      cover: "assets/english.png",
+      file: "pages/pandoc.md",
+      cover: "assets/pandoc.png",
     },
   ];
 

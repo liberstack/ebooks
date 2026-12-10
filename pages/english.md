@@ -16,7 +16,7 @@
 
 
 - **Formato:** EPUB
-- **Extensão:** Aproximadamente 50 páginas
+- **Extensão:** Aproximadamente 80 páginas
 - **Nível:** Introdutório
 - **Vocabulário:** Inglês técnico para desenvolvedores
 - **Conteúdo:** Short stories, gramática, frases e exercícios
