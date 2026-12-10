@@ -58,11 +58,11 @@
   }
 
   function renderHome() {
-    document.title = "Liberstack/ebooks";
+    document.title = "Liberstack/store";
     app.innerHTML =
       '<section class="home">' +
-      "<h1>Ebooks</h1>" +
-      '<p class="lead">Livros técnicos sobre Programação Web, projetos JavaScript, Python, Markdown, Workflow e ferramentas digitais.</p>' +
+      "<h1>Programação Web, projetos JavaScript, Python, Markdown, Workflow e ferramentas digitais.</h1>" +
+      '<p class="lead"></p>' +
       '<ul class="cards">' +
       EBOOKS.map(function (e, i) {
         const num = String(i + 1).padStart(2, "0");
