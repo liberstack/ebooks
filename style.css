@@ -95,7 +95,7 @@ a:hover {
 }
 
 .brand::after {
-  content: "_";
+  content: "";
 }
 
 #nav {
