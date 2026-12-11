@@ -15,12 +15,11 @@
   <img style="margin-left: 0; width: 38%; height: 38%;" src="assets/roadmap.png" alt="Descrição da imagem">
 </div>
 
-- **Formato:** ZIP (Arquivos/Documentação Markdown) 
-- **Extensão:** Aproximadamente 20 arquivos
+- **Formato:** ZIP (Documentação Markdown) 
+- **Extensão:** mais de 20 arquivos e boilerplates 
 - **Linguagens:** JavaScript e Python
 - **Fundamentos:** HTML, CSS, Git e GitHub
-- **Projetos:** SPA, automação, web scraping e análise de dados
-- **Tópicos:** APIs, back-end, bancos de dados e DevOps
+- **Projetos:** SPA, APIs, automação, web scraping e análise de dados
 - **Extras:** Roadmaps e referências técnicas
 
 

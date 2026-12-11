@@ -22,7 +22,6 @@
 - **Conteúdo:** Guia prático passo a passo
 - **Ferramentas:** Markdown, Pandoc, terminal e PowerShell
 - **Recursos:** Metadados YAML, capas, CSS e sumário automático
-- **Extensão:** Aproximadamente 50 páginas
 
 
 
